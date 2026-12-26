@@ -1,0 +1,10 @@
+{
+  "slug": "ru/add-domains-to-search-console-in-bulk",
+  "profile": "landscape",
+  "width": 1200,
+  "height": 630,
+  "template": "301sh-og-landscape",
+  "alt": "Search Console подтверждает домены по одному. Вызовы API для целого списка, вызов, который молча не создаёт ресурс, и что с этим делает ожидающая зона.",
+  "bytes": 101967,
+  "sha256": "3825912bb075214d"
+}

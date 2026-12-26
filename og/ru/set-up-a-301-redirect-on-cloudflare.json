@@ -1,0 +1,10 @@
+{
+  "slug": "ru/set-up-a-301-redirect-on-cloudflare",
+  "profile": "landscape",
+  "width": 1200,
+  "height": 630,
+  "template": "301sh-og-landscape",
+  "alt": "Весь домен на новый, www на домен без www, старая страница на новую: правило 301 редиректа на Cloudflare для каждого случая и проверка через curl.",
+  "bytes": 87805,
+  "sha256": "036a2e5602cc807a"
+}
